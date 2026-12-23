@@ -1,0 +1,228 @@
+{
+ "viewBox": [
+  0.0,
+  0.0,
+  566.0,
+  200.0
+ ],
+ "fps": 30.0,
+ "easing": "ease-in-out",
+ "bezier": [
+  0.65,
+  0.0,
+  0.35,
+  1.0
+ ],
+ "drawStart": 0.2,
+ "drawEnd": 1.8,
+ "fillStart": 1.55,
+ "fillEnd": 2.0,
+ "duration": 2.0,
+ "contours": [
+  {
+   "key": "ring.0",
+   "element": "ring",
+   "d": "M100 20 C144.183 20 180 55.817 180 100 C180 144.183 144.183 180 100 180 C55.817 180 20 144.183 20 100 C20 55.817 55.817 20 100 20 Z",
+   "length": 502.655,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 0.2,
+   "end": 0.4,
+   "startFrame": 6,
+   "endFrame": 12
+  },
+  {
+   "key": "ring.1",
+   "element": "ring",
+   "d": "M100 36 C64.654 36 36 64.654 36 100 C36 135.346 64.654 164 100 164 C135.346 164 164 135.346 164 100 C164 64.654 135.346 36 100 36 Z",
+   "length": 402.124,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 0.34,
+   "end": 0.54,
+   "startFrame": 10,
+   "endFrame": 16
+  },
+  {
+   "key": "sail-main.0",
+   "element": "sail-main",
+   "d": "M106 52 C130 76 142 106 140 134 L106 134 Z",
+   "length": 207.515,
+   "closed": true,
+   "colour": "#ff6a3d",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 0.48,
+   "end": 0.68,
+   "startFrame": 14,
+   "endFrame": 20
+  },
+  {
+   "key": "sail-jib.0",
+   "element": "sail-jib",
+   "d": "M96 76 C86 96 75 116 62 134 L96 134 Z",
+   "length": 159.305,
+   "closed": true,
+   "colour": "#ff6a3d",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 0.62,
+   "end": 0.82,
+   "startFrame": 19,
+   "endFrame": 25
+  },
+  {
+   "key": "o.1",
+   "element": "o",
+   "d": "M262 76 C248.745 76 238 86.745 238 100 C238 113.255 248.745 124 262 124 C275.255 124 286 113.255 286 100 C286 86.745 275.255 76 262 76 Z",
+   "length": 150.796,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 0.76,
+   "end": 0.96,
+   "startFrame": 23,
+   "endFrame": 29
+  },
+  {
+   "key": "o.0",
+   "element": "o",
+   "d": "M262 60 C284.091 60 302 77.909 302 100 C302 122.091 284.091 140 262 140 C239.909 140 222 122.091 222 100 C222 77.909 239.909 60 262 60 Z",
+   "length": 251.327,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 0.9,
+   "end": 1.1,
+   "startFrame": 27,
+   "endFrame": 33
+  },
+  {
+   "key": "r.0",
+   "element": "r",
+   "d": "M318 60 L352 60 C364.394 60 375.064 68.748 377.495 80.901 C379.926 93.054 373.44 105.233 362 110 L382 140 L363 140 L346 112 L334 112 L334 140 L318 140 Z",
+   "length": 329.229,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 1.04,
+   "end": 1.24,
+   "startFrame": 31,
+   "endFrame": 37
+  },
+  {
+   "key": "r.1",
+   "element": "r",
+   "d": "M334 76 L334 96 L352 96 C357.523 96 362 91.523 362 86 C362 80.477 357.523 76 352 76 Z",
+   "length": 87.416,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 1.18,
+   "end": 1.38,
+   "startFrame": 35,
+   "endFrame": 41
+  },
+  {
+   "key": "v.0",
+   "element": "v",
+   "d": "M394 60 L412 60 L430 116 L448 60 L466 60 L440 140 L420 140 Z",
+   "length": 341.881,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 1.32,
+   "end": 1.52,
+   "startFrame": 40,
+   "endFrame": 46
+  },
+  {
+   "key": "a.0",
+   "element": "a",
+   "d": "M474 140 L500 60 L520 60 L546 140 L528 140 L523 123 L497 123 L492 140 Z",
+   "length": 285.678,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 1.46,
+   "end": 1.66,
+   "startFrame": 44,
+   "endFrame": 50
+  },
+  {
+   "key": "a.1",
+   "element": "a",
+   "d": "M501.5 108 L518.5 108 L510 81 Z",
+   "length": 73.613,
+   "closed": true,
+   "colour": "#f2efe8",
+   "width": 2.264,
+   "keepStroke": false,
+   "start": 1.6,
+   "end": 1.8,
+   "startFrame": 48,
+   "endFrame": 54
+  }
+ ],
+ "fills": [
+  {
+   "id": "ring",
+   "d": "M100 20 C144.183 20 180 55.817 180 100 C180 144.183 144.183 180 100 180 C55.817 180 20 144.183 20 100 C20 55.817 55.817 20 100 20 Z M100 36 C64.654 36 36 64.654 36 100 C36 135.346 64.654 164 100 164 C135.346 164 164 135.346 164 100 C164 64.654 135.346 36 100 36 Z",
+   "colour": "#f2efe8",
+   "rule": "nonzero",
+   "opacity": 1.0
+  },
+  {
+   "id": "sail-main",
+   "d": "M106 52 C130 76 142 106 140 134 L106 134 Z",
+   "colour": "#ff6a3d",
+   "rule": "nonzero",
+   "opacity": 1.0
+  },
+  {
+   "id": "sail-jib",
+   "d": "M96 76 C86 96 75 116 62 134 L96 134 Z",
+   "colour": "#ff6a3d",
+   "rule": "nonzero",
+   "opacity": 1.0
+  },
+  {
+   "id": "o",
+   "d": "M262 60 C284.091 60 302 77.909 302 100 C302 122.091 284.091 140 262 140 C239.909 140 222 122.091 222 100 C222 77.909 239.909 60 262 60 Z M262 76 C248.745 76 238 86.745 238 100 C238 113.255 248.745 124 262 124 C275.255 124 286 113.255 286 100 C286 86.745 275.255 76 262 76 Z",
+   "colour": "#f2efe8",
+   "rule": "nonzero",
+   "opacity": 1.0
+  },
+  {
+   "id": "r",
+   "d": "M318 60 L352 60 C364.394 60 375.064 68.748 377.495 80.901 C379.926 93.054 373.44 105.233 362 110 L382 140 L363 140 L346 112 L334 112 L334 140 L318 140 Z M334 76 L334 96 L352 96 C357.523 96 362 91.523 362 86 C362 80.477 357.523 76 352 76 Z",
+   "colour": "#f2efe8",
+   "rule": "nonzero",
+   "opacity": 1.0
+  },
+  {
+   "id": "v",
+   "d": "M394 60 L412 60 L430 116 L448 60 L466 60 L440 140 L420 140 Z",
+   "colour": "#f2efe8",
+   "rule": "nonzero",
+   "opacity": 1.0
+  },
+  {
+   "id": "a",
+   "d": "M474 140 L500 60 L520 60 L546 140 L528 140 L523 123 L497 123 L492 140 Z M501.5 108 L518.5 108 L510 81 Z",
+   "colour": "#f2efe8",
+   "rule": "nonzero",
+   "opacity": 1.0
+  }
+ ]
+}

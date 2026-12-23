@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 200" width="566" height="200">
+  <!-- Orva is a fictional brand, drawn for the examples in this repository. -->
+  <path id="ring" fill="#f2efe8" d="M100 20 A80 80 0 1 1 100 180 A80 80 0 1 1 100 20 Z M100 36 A64 64 0 1 0 100 164 A64 64 0 1 0 100 36 Z"/>
+  <path id="sail-main" fill="#ff6a3d" d="M106 52 C130 76 142 106 140 134 L106 134 Z"/>
+  <path id="sail-jib" fill="#ff6a3d" d="M96 76 C86 96 75 116 62 134 L96 134 Z"/>
+  <path id="o" fill="#f2efe8" d="M262 60 A40 40 0 1 1 262 140 A40 40 0 1 1 262 60 Z M262 76 A24 24 0 1 0 262 124 A24 24 0 1 0 262 76 Z"/>
+  <path id="r" fill="#f2efe8" d="M318 60 H352 A26 26 0 0 1 362 110 L382 140 H363 L346 112 H334 V140 H318 Z M334 76 V96 H352 A10 10 0 0 0 352 76 Z"/>
+  <path id="v" fill="#f2efe8" d="M394 60 H412 L430 116 L448 60 H466 L440 140 H420 Z"/>
+  <path id="a" fill="#f2efe8" d="M474 140 L500 60 H520 L546 140 H528 L523 123 H497 L492 140 Z M501.5 108 H518.5 L510 81 Z"/>
+</svg>
